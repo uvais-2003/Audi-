@@ -1,0 +1,93 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background: #0a0a0a;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: black url("https://images.cars.com/cldstatic/wp-content/uploads/audi-e-tron-gt-2022-oem-02-dashboard--front-row--interior.jpg") center/cover no-repeat;
+  /* background: black url("https://keycardservices.co.uk/wp-content/uploads/2024/05/An-Audi-car-interior-featuring-the-Virtual-Cockpit-display.-The-dashboard-is-sleek-and-modern-with-a-high-resolution-screen-showing-navigation-and-oth.webp") center/cover no-repeat; */
+  text-align: center;
+}
+.hero h1 {
+  font-size: 3rem;
+}
+.hero h1 span {
+  color: #d40000;
+}
+.hero p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #ddd;
+}
+
+/* Parallax Sections */
+.parallax {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.content h1{
+    font-size: 5rem;
+    margin-top: 150px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ff3c3c;
+}
+p {
+  font-size: 1.1rem;
+  color: #fffdfd;
+}
+
+/* Background images for each era */
+.audi-1930s { background-image: url("./image\ 2.png"); }
+.audi-1960s { background-image: url("./image3.png"); }
+.audi-1980s { background-image: url("./image4.png"); }
+.audi-2000s { background-image: url("./image\ 6.png"); }
+/* .audi-2020s { background-image: url("https://images.carexpert.com.au/resize/3000/-/cms/v1/media/2022-07-2022-audi-e-tron-s-sportback-hero.jpg"); } */
+.audi-2020s { background-image: url("https://cdn.motor1.com/images/mgl/9m4RBp/s3/2025-audi-e-tron-gt.jpg"); }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 0px;
+  background: #111;
+  color: #aaa;
+  padding-bottom: 5px;
+}
